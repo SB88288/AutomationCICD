@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="testng1">
+    <listeners>
+        <listener class-name="ShopCart.Base.Listeners"></listener>
+    </listeners>
+    <test name="ErrorPage">
+        <classes>
+            <class name="ShopCart.TestCases.ErrorTest">
+                <methods>
+                    <include name="getError"/>
+                    <include name="getProductError"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+  <!--  <test  name="TestPage">
+        <classes>
+            <class name="ShopCart.TestCases.TestPage">
+                <methods>
+                    <include name="Submitpage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    -->
+</suite>
